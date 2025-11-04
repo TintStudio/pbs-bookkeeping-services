@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional bookkeeping services in Dandenong, VIC. Expert BAS agents, Xero specialists, and payroll management for local businesses. Free 30-minute audit.">
+    <meta name="keywords" content="bookkeeping Dandenong, BAS agent Dandenong, Xero accounting Dandenong, tax services, payroll Dandenong, business bookkeeping">
+    <meta name="author" content="PBS Bookkeeping">
+    <meta property="og:title" content="Professional Bookkeeping Services Dandenong - BAS Agents & Xero Experts">
+    <meta property="og:description" content="Trusted bookkeeping and accounting services for Dandenong businesses. Local BAS agents, cloud migration, and payroll solutions.">
+    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.placename" content="Dandenong, Victoria">
+    <meta name="geo.position" content="-37.9681;145.2325">
+    <link rel="canonical" href="https://pbs-bookkeeping-services.vercel.app/locations/dandenong-vic.html">
+    <title>Professional Bookkeeping Services - Dandenong</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand h2 {
+            color: #fff;
+            font-size: 1.8rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-menu li {
+            position: relative;
+        }
+
+        .nav-menu a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: #3498db;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: #ecf0f1;
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* Submenu Styles */
+        .nav-item {
+            position: relative;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            background-color: #1a252f;
+            flex-direction: column;
+            min-width: 200px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin-top: 0;
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            z-index: 1001;
+        }
+
+        .nav-item:hover .submenu {
+            display: flex !important;
+        }
+
+        .submenu a {
+            padding: 0.8rem 1.5rem;
+            color: #fff !important;
+            text-decoration: none;
+            transition: background-color 0.3s;
+            border-bottom: 1px solid #2c3e50;
+            white-space: nowrap;
+            display: block;
+            text-align: left;
+            font-weight: normal;
+        }
+
+        .submenu a:last-child {
+            border-bottom: none;
+        }
+
+        .submenu a:hover {
+            background-color: #3498db;
+            color: #fff !important;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: absolute;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: #2c3e50;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+                gap: 0;
+                align-items: flex-start;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                padding: 1rem 0;
+                width: 100%;
+            }
+
+            .submenu {
+                position: static;
+                display: none;
+                background-color: #34495e;
+                box-shadow: none;
+                border-radius: 0;
+                margin-top: 0;
+                padding-left: 1rem;
+            }
+
+            .nav-item.active-mobile .submenu {
+                display: flex;
+            }
+
+            .nav-item > a::after {
+                content: ' ▼';
+                font-size: 0.8rem;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 3rem 0;
+        }
+
+        .featured-article {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .article-content h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        .article-content h3 {
+            color: #34495e;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .article-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+
+        /* CTA Box */
+        .cta-box {
+            background-color: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border-left: 4px solid #3498db;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .btn-secondary {
+            background-color: #27ae60;
+        }
+
+        .btn-secondary:hover {
+            background-color: #229954;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-group .btn {
+            flex: 1;
+            min-width: 120px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .service-card {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .service-card h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: #555;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        /* Locations Grid */
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .location-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1.5rem;
+            border-radius: 8px;
+            color: white;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .location-card:hover {
+            transform: scale(1.05);
+        }
+
+        .location-card a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+            padding: 0.5rem 0;
+        }
+
+        .location-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Testimonial Styles */
+        .testimonial-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        /* FAQ Styles */
+        .faq-container {
+            margin-top: 2rem;
+        }
+
+        .faq-item {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            background-color: #f5f5f5;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .faq-question:hover {
+            background-color: #efefef;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+            color: #667eea;
+        }
+
+        .faq-question.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background-color: #fafafa;
+        }
+
+        .faq-answer.show {
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            padding: 1.5rem;
+            margin: 0;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 0 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #3498db;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #ecf0f1;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: #3498db;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #34495e;
+            padding-top: 1rem;
+            text-align: center;
+        }
+
+        .contact-info {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            position: relative;
+            text-align: center;
+            animation: slideUp 0.4s;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            right: 1.5rem;
+            top: 1.5rem;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #999;
+            transition: color 0.3s;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover {
+            color: #333;
+        }
+
+        .modal-title {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .modal-heading {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .modal-price {
+            font-size: 1.8rem;
+            color: #e74c3c;
+            text-decoration: line-through;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+        }
+
+        .modal-description {
+            color: #555;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .modal-image {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .modal .btn {
+            width: 100%;
+            background-color: #e74c3c;
+            padding: 1rem;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .modal .btn:hover {
+            background-color: #c0392b;
+        }
+
+        @media (max-width: 600px) {
+            .modal-content {
+                padding: 2rem;
+            }
+
+            .modal-heading {
+                font-size: 1.5rem;
+            }
+
+            .modal-price {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+
+<script type='application/ld+json'> 
+  
+  {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "PBS Bookkeeping Dandenong",
+  "image": "https://pbservice.com.au/images/logo.png",
+  "@id": "https://pbservice.com.au/locations/dandenong-vic.html",
+  "url": "https://pbservice.com.au/locations/dandenong-vic.html",
+  "telephone": "1300 772 227",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Dandenong VIC 3175",
+    "addressLocality": "Dandenong",
+    "addressRegion": "VIC",
+    "postalCode": "3175",
+    "addressCountry": "Australia"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "-37.9681",
+    "longitude": "145.2325"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00",
+    "closes": "17:00"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/pbsbookkeeping",
+    "https://www.linkedin.com/company/pbsbookkeeping"
+  ],
+  "serviceType": [
+    "Bookkeeping Services",
+    "BAS Preparation and Lodgement",
+    "Payroll and Superannuation",
+    "Xero Cloud Migration",
+    "Management Reporting"
+  ],
+  "areaServed": [
+    "Dandenong",
+    "Springvale",
+    "Noble Park",
+    "Keysborough",
+    "Doveton",
+    "Eumemmerring"
+  ]
+}
+
+    </script>
+
+
+
+</head>
+<body>
+     <!-- Modal Popup -->
+    <div id="strategyModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-title">— Don't Miss Out</div>
+            <h2 class="modal-heading">FREE Strategy Session<br>valued at <span class="modal-price">$990</span></h2>
+            <p class="modal-description">Let us show you where we can save you 4 hrs PER WEEK in your bookkeeping and finances!</p>
+            <a href="https://pbservice.com.au/contact/" class="btn">Book A Free Session</a>
+        </div>
+    </div>
+    
+     <!-- Navigation -->
+   <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>PBS Bookkeeping</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="https://pbs-bookkeeping-services.vercel.app/" class="active">Home</a></li>
+                <li class="nav-item">
+                    <a href="#services">Services</a>
+                    <div class="submenu">
+                        <a href="https://pbs-bookkeeping-services.vercel.app/services/bas-agent.html">BAS Agent</a>
+                        <a href="https://pbs-bookkeeping-services.vercel.app/services/payroll.html">Payroll</a>
+                        <a href="https://pbs-bookkeeping-services.vercel.app/services/management-reporting.html">Management Reporting</a>
+                        <a href="https://pbs-bookkeeping-services.vercel.app/services/cloud-migration-to-xero.html">Cloud Migration to Xero</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#locations">Locations</a>
+                    <div class="submenu">
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/narre-warren-vic.html">Narre Warren<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/dandenong-vic.html">Dandenong<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/st-kilda-vic.html">St Kilda<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/richmond-vic.html">Richmond<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/werribee-vic.html">Werribee<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/essendon-vic.html">Essendon<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/epping-vic.html">Epping<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/doncaster-vic.html">Doncaster<a>
+<a href="https://pbs-bookkeeping-services.vercel.app/locations/ringwood-vic.html">Ringwood<a>
+  <a href="https://pbs-bookkeeping-services.vercel.app/locations/frankston-vic.html">Frankston<a>
+
+                    </div>
+                </li>
+                <li><a href="https://pbs-bookkeeping-services.vercel.app/about-us.html">About Us</a></li>
+                <li><a href="https://pbs-bookkeeping-services.vercel.app/contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Bookkeeping Services Dandenong — Trusted BAS Agents & Xero Specialists</h1>
+            <p class="hero-subtitle">Helping Dandenong Businesses Save Time, Stay ATO-Compliant, and Regain Financial Control
+</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Section: Main CTA -->
+            <article class="featured-article">
+                <div class="article-content">
+                    <p class="lead">Running your business in Dandenong should feel rewarding — not like another after-hours job.</p>
+
+                    <p>At PBS - Professional Bookkeeping Service, we help business owners replace financial stress with systems that actually work. Our certified team of BAS agents and Xero experts simplify the numbers so you can focus on what really matters — running and growing your business.</p>
+
+                     <p>Whether you're a tradie, manufacturing business, hospitality operator, or consultant in Dandenong, we'll design a bookkeeping system that keeps your business compliant, efficient, and stress-free.
+</p>
+
+                    <div class="cta-box">
+                        <p><strong>👉 Claim your Free 30-Minute Bookkeeping Systems Audit</strong> — and discover how to save up to 4 hours each week in admin.</p>
+                        <a href="https://pbservice.com.au/contact/" class="btn btn-primary" rel="nofollow">Get Your Free Audit</a>
+                    </div>
+                </div>
+            </article>
+
+                <!-- Section: Services Overview with Read More -->
+            <article class="featured-article" id="services-bookkeeping">
+                <h2>Our Core Services</h2>
+                
+                <div class="article-content">
+                    <p class="lead">Comprehensive bookkeeping solutions tailored to your business needs.</p>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <h4>📊 BAS Agent Services in Dandenong</h4>
+                            <p>Stay ATO-compliant without stress. Our registered BAS agents handle all compliance and lodgement requirements with accuracy and reliability.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/services/bas-agent.html" class="btn btn-secondary">Read More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>💼 Payroll & Superannuation</h4>
+                            <p>Simplify payroll using Xero automation. Every pay run, tax calculation, and super payment handled seamlessly and compliantly.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/services/payroll.html" class="btn btn-secondary">Read More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>📈 Management Reporting</h4>
+                            <p>Transform raw data into valuable insights. Monthly reports highlight trends, margins, and cash-flow forecasts for smarter decisions.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/services/management-reporting.html" class="btn btn-secondary">Read More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>☁️ Cloud Migration to Xero</h4>
+                            <p>Move from spreadsheets or outdated software to modern cloud bookkeeping. We handle migration, training, and ongoing support.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/services/cloud-migration-to-xero.html" class="btn btn-secondary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Section: Bookkeeping Services by Location -->
+            <article class="featured-article" id="locations">
+                <h2>Bookkeeping Services by Location</h2>
+                
+                <div class="article-content">
+                    <p class="lead">Professional bookkeeping tailored to your local Melbourne area. Whether you're in the CBD or suburbs, our team delivers expert BAS preparation, payroll processing, and cloud migration services.</p>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <h4>📊 Narre Warren Bookkeeping</h4>
+                            <p>Our head office location offering comprehensive bookkeeping, BAS agent services, and Xero setup for local businesses.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/narre-warren-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>📍 Dandenong Bookkeeping</h4>
+                            <p>Serving Dandenong's diverse business community with reliable BAS preparation, payroll, and financial reporting solutions.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/dandenong-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🌊 St Kilda Bookkeeping</h4>
+                            <p>Expert bookkeeping for St Kilda entrepreneurs, tradies, and hospitality businesses needing cloud-based accounting.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/st-kilda-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🏘️ Richmond Bookkeeping</h4>
+                            <p>Richmond-based businesses trust us for accurate BAS lodgement, Xero migration, and monthly management reporting.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/richmond-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🌳 Werribee Bookkeeping</h4>
+                            <p>Comprehensive bookkeeping services for Werribee and west Melbourne businesses seeking financial clarity.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/werribee-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>✈️ Essendon Bookkeeping</h4>
+                            <p>Serving Essendon's diverse business community with reliable BAS, payroll, and cloud accounting solutions.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/essendon-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🛣️ Epping Bookkeeping</h4>
+                            <p>Epping-based businesses benefit from our fixed-fee bookkeeping packages and ATO compliance expertise.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/epping-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🏪 Doncaster Bookkeeping</h4>
+                            <p>Doncaster entrepreneurs receive tailored bookkeeping systems designed for growth and profitability tracking.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/doncaster-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🎯 Ringwood Bookkeeping</h4>
+                            <p>Ringwood businesses trust our team for seamless Xero setup, BAS preparation, and strategic financial guidance.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/ringwood-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+
+                        <div class="service-card">
+                            <h4>🌅 Frankston Bookkeeping</h4>
+                            <p>Frankston's small business owners rely on us for accurate bookkeeping, payroll, and compliance reporting.</p>
+                            <a href="https://pbs-bookkeeping-services.vercel.app/locations/frankston-vic.html" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- Section: Why Choose PBS -->
+            <article class="featured-article">
+                <h2>Your Local Bookkeeping Specialists in Dandenong</h2>
+                
+                <div class="article-content">
+                    <p class="lead">For more than 40 years, PBS has been the financial backbone of Dandenong's diverse business community.</p>
+
+                    <p>From manufacturing and import/export to hospitality, retail, and professional services, our Dandenong team understands what it takes to stay profitable, compliant, and organised in today's fast-moving business environment.</p>
+
+                    <p>We know the local area, the people, and the challenges — because we work right here in the 3175 postcode community. Using modern Xero cloud bookkeeping, we give you real-time reports, ATO-ready compliance, and peace of mind that your books are always in order.</p>
+
+                
+                </div>
+            </article>
+
+            <!-- Section: Core Services -->
+            <article class="featured-article">
+                <h2>Why Dandenong Businesses Choose PBS</h2>
+                
+                <div class="article-content">
+                    <h3>✅ Registered BAS Agents & Cloud Specialists</h3>
+                    <p>Our bookkeepers are all registered BAS agents and certified Xero professionals. We understand Australian Taxation Office (ATO) compliance inside out — from quarterly lodgements to payroll superannuation. You'll get accurate, audit-ready books and smart systems designed to keep your business in the clear.</p>
+
+                    <h3>✅ Designed for Small Business Owners
+</h3>
+                    <p>We work with tradies, manufacturers, retailers, hospitality owners, and professionals who are tired of chasing invoices and balancing spreadsheets. Our cloud-based bookkeeping systems automate repetitive admin and sync seamlessly with tools like Xero, MYOB, and QuickBooks. Everything stays simple, visible, and easy to manage.</p>
+
+                    <h3>✅ Local Support, No Outsourcing</h3>
+                    <p>You'll never be passed off to an offshore team. All our bookkeeping and BAS work is managed by qualified professionals right here in Dandenong — with direct access to our team for face-to-face support when needed.</p>
+
+                    <h3>✅ Fixed-Fee Transparency
+</h3>
+                    <p>No surprises, no hidden costs. Our fixed-fee packages make professional bookkeeping affordable for small and growing businesses. Each plan includes monthly reporting, regular check-ins, and unlimited questions — because you should never pay extra to understand your own numbers.</p>
+                </div>
+            </article>
+
+            <!-- Section: Who We Help -->
+            <article class="featured-article">
+                <h2>Our Core Bookkeeping Services in Dandenong</h2>
+                
+                <div class="article-content">
+                    <h3>BAS Preparation & Lodgement
+</h3>
+                    <p>Keep your business compliant without the stress. We prepare, review, and lodge your Business Activity Statements accurately and on time — ensuring GST and PAYG are handled correctly. You'll never miss another ATO deadline again. 📍 Ideal for: Small businesses in Dandenong and surrounding areas managing quarterly BAS submissions.
+</p>
+
+                    <h3>Payroll & Superannuation
+
+</h3>
+                    <p>We handle every aspect of payroll management — from employee setup to super contributions and EOFY summaries. Our Xero Payroll automation ensures every pay run is compliant, consistent, and ATO-ready. No more late payments or manual errors.</p>
+
+                    <h3>Management Reporting & Cash-Flow Insights</h3>
+                    <p>Numbers alone don't tell the story — that's where we come in. Our monthly management reports highlight your real-time profit, expenses, and cash flow so you can make informed decisions. We help you understand where your money's going and how to improve it. This is financial clarity — not confusion.
+
+</p>
+
+                    <h3>Cloud Migration to Xero
+</h3>
+                    <p>Still relying on old spreadsheets or desktop programs? We'll migrate your books to Xero Cloud Bookkeeping with zero downtime. Our specialists clean up your data, create a streamlined chart of accounts, and train your team for confidence using the new system. 📍 Perfect for: Dandenong small businesses upgrading from MYOB or Excel to Xero.</p>
+                </div>
+            </article>
+
+    <!-- Section: Final CTA -->
+            <article class="featured-article" style="background-color: #f8f9fa; text-align: center;">
+                <h2 id="contact">Ready to Simplify Your Bookkeeping?</h2>
+                
+                <div class="article-content">
+                    <p class="lead">👉 <a href="tel:+61 1300 772 227" class="btn btn-primary">Call +61 1300 772 227</a> or book your free 30-minute audit below</p>
+                    
+                    <div class="contact-info">
+                        <h4 style="color: #2c3e50; margin-bottom: 1rem;">📍 PBS - Professional Bookkeeping Service</h4>
+                        <p><strong>Address:</strong> Level 2, 66 Victor Crescent, Narre Warren VIC 3805, Australia</p>
+                        <p><strong>Phone:</strong> <a href="tel:+61 1300 772 227" style="color: #667eea; text-decoration: none; font-weight: bold;">+61 1300 772 227</a></p>
+                        <p><strong>Website:</strong> <a href="https://pbservice.com.au/" target="_blank" style="color: #667eea; text-decoration: none;">https://pbservice.com.au/</a></p>
+                        
+                        <h4 style="color: #2c3e50; margin-top: 1.5rem; margin-bottom: 1rem;">⏰ Working Hours</h4>
+                        <p>Monday - Friday: 9 am – 5 pm<br>Saturday & Sunday: Closed</p>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- Section: What Makes PBS Different -->
+            <article class="featured-article">
+                <h2>Neighbourhoods, Landmarks & Areas We Serve in Dandenong</h2>
+                
+                <div class="article-content">
+
+                 
+                    <p>We proudly serve every part of Dandenong (postcode 3175) and its neighbouring areas across the Greater Dandenong municipality. Whether you run a manufacturing business on McCormack Road, a retail store in the Dandenong CBD, a restaurant near Fountain Gate, or a trade workshop in Springvale, we're your go-to local bookkeeping team.</p>
+
+                    <h3>Neighbourhoods & Business Zones</h3>
+                    <p><strong>Dandenong CBD (Lonsdale Street):</strong> professional services, retail, and office-based businesses at the heart of Dandenong.</p>         
+                    <p><strong>Dandenong Market Precinct:</strong> market traders, wholesale operators, and food vendors managing complex inventory.</p>
+
+
+                     <p><strong>Foster Street Business Zone:</strong> automotive services, mechanics, and trade workshops requiring job costing and client tracking.</p>         
+                    <p><strong>McCormack Road Industrial Estate:</strong> manufacturing, warehousing, and logistics businesses needing detailed management reports.</p>
+
+
+                     <p><strong>Springvale Area:</strong> diverse small businesses, tradies, and family-run operations seeking reliable local support.
+</p>         
+
+
+<h3>Nearby Suburbs Covered</h3>
+                    <p><strong>Noble Park | Keysborough | Doveton | Eumemmerring | Bangora | Hallam</strong></p>         
+
+                </div>
+            </article>
+
+
+              <!-- Section: Who We Serve -->
+            <article class="featured-article">
+                <h2>Who We Serve & How We Solve Their Real Problems</h2>
+                
+                <div class="article-content">
+                    <p>Running a small business in Dandenong means wearing too many hats — managing production, clients, staff, and suppliers — while the bookkeeping piles up in the background. Most local business owners we meet share similar stories:
+</p>
+
+<ul>
+<li>I'm tired of spending hours fixing spreadsheets and tracking invoices.</li>
+<li>My last bookkeeper overcharged me and missed deadlines.</li>
+<li>I just want someone who explains things in plain English, not jargon.</li>
+</ul>
+<br>
+<p>We get it. That's why PBS Bookkeeping was built for real people running real businesses — not accountants who speak in jargon.
+</p>
+
+
+                    <h3>Our Local Solution for Dandenong Business Owners
+</h3>
+   <p>PBS Bookkeeping Dandenong partners with a wide variety of small businesses, including:
+
+</p>
+<ul>
+<li><strong>Manufacturing & Wholesalers:</strong> Manage production costs, inventory, and multi-location reporting with full GST and BAS compliance.
+</li>
+<li><strong>Retailers & Import/Export:</strong> Real-time tracking for sales, stock movements, and payroll through Xero integrations.
+</li>
+<li><strong>Tradies & Service Providers:</strong> Automate job costing, invoicing cycles, and clear client profitability reports.
+</li>
+
+<li><strong>Hospitality & Food Businesses:</strong> Sync your POS and online orders for up-to-date financial tracking and food cost analysis.
+</li>
+
+</ul>
+
+<br>
+<p>Every business is different — that's why our bookkeeping is designed around your industry, your tools, and your goals.</p>
+
+<h3>Built for the Dandenong Business Landscape
+</h3>
+<p>We know Dandenong's mix of manufacturing, wholesale, hospitality, retail, and service providers. You'll find our clients around the McCormack Road precinct, Dandenong CBD, Foster Street, and Springvale — all looking for the same thing: bookkeeping that's accurate, affordable, and easy to understand.</p>
+
+ <p>Our systems are fully cloud-based, which means you can check your financials from the factory floor, shop floor, kitchen, or office — without chasing paperwork or emails.
+</p>
+
+<h3>Why This Matters</h3>
+
+<p>Your business deserves more than compliance. We help you understand your numbers, reduce admin stress, and build long-term financial stability. Because when your books are in order, you make smarter decisions — and spend more time doing what you love.</p>
+
+</div>
+            </article>
+
+
+
+               <!-- Section: Who We Serve -->
+            <article class="featured-article">
+                <h2>The PBS Difference</h2>
+                
+                <div class="article-content">
+                  <h3>Experience That Builds Confidence
+</h3>
+                    <p>
+Since 1983, PBS has supported Melbourne businesses with bookkeeping that's accurate, transparent, and efficient. We've seen every type of accounting mess in Dandenong — and we know how to fix it fast.
+
+                    </p>
+
+  <h3>Local Knowledge, Real Relationships</h3>
+                    <p>
+We're part of the Dandenong business ecosystem — not a national call centre. You'll see us around the Dandenong CBD, McCormack Road, and local networking events — building the same local trust we bring to every client file.
+
+                    </p>
+
+                      <h3>Accuracy Meets Technology
+</h3>
+                    <p>
+We blend decades of experience with modern cloud-based precision. Every report and reconciliation is double-checked by certified professionals for error-free, audit-ready results.
+
+                    </p>
+
+                      <h3>Affordable, Growth-Focused Packages
+</h3>
+                    <p>
+Our fixed-fee bookkeeping plans scale with your business — whether you're just starting out or managing a growing team. We make financial clarity accessible to Dandenong businesses of all sizes.
+
+                    </p>
+
+
+
+
+</div>
+            </article>
+
+            
+            <!-- Section: Client Success Stories -->
+            <article class="featured-article">
+                <h2>Client Success Stories</h2>
+                
+                <div class="article-content">
+                    <div class="testimonial-container">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"PBS took over our books when things were a mess. Within weeks, everything was organised in Xero, and we finally understood our cash flow. Best decision we made for our manufacturing business."</p>
+                            <p class="testimonial-author">– Manufacturing Owner, Dandenong</p>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"We used to spend weekends doing BAS and payroll. Now, PBS handles everything with clear reports every month. Couldn't recommend them more to anyone in Dandenong."</p>
+                            <p class="testimonial-author">– Retail Manager, Dandenong CBD</p>
+                        </div>
+                    </div>
+
+                    <p class="lead" style="margin-top: 2rem; text-align: center;">Each testimonial reflects what we strive for — accuracy, relief, and trust that grows with your business</p>
+
+  <div class="cta-box" style="background-color: rgba(255,255,255,0.1); border-left-color: white;">
+                        <a href="https://www.google.com/maps/place/PBS+-+Professional+Bookkeeping+Service/@-38.0054846,145.2731158,11.77z/data=!3m1!5s0x6ad613274b97d06f:0x66a907f1af98fecf!4m8!3m7!1s0x6ad66ab44828aceb:0x97953b6519da3821!8m2!3d-38.023473!4d145.313744!9m1!1b1!16s%2Fg%2F1tklqpqh?entry=ttu&g_ep=EgoyMDI1MTAyOS4yIKXMDSoASAFQAw%3D%3D" class="btn btn-primary" rel="nofollow">Read More</a>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- Section: CTA Growth -->
+            <article class="featured-article" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                <h2 style="color: white;">Take Control of Your Finances Today
+</h2>
+                
+                <div class="article-content" style="color: white;">
+                    <p class="lead" style="color: white;">Your time is too valuable to waste on admin and ATO stress. At PBS Bookkeeping Dandenong, we bring order, clarity, and confidence to your business finances — so you can focus on what you do best.
+</p>
+
+                    <p style="color: white;">💬 <strong>Book your Free 30-Minute Bookkeeping Systems Audit today</strong> — to uncover inefficiencies, reduce costs, and get back valuable time.</p>
+
+                    <div class="cta-box" style="background-color: rgba(255,255,255,0.1); border-left-color: white;">
+                        <a href="https://pbservice.com.au/contact/" class="btn btn-primary" rel="nofollow">👉 Book Now →</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Section: FAQs -->
+            <article class="featured-article">
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="article-content">
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>Why should I choose PBS for bookkeeping in Dandenong?</span>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Because we're local, certified, and experienced. Our registered BAS agents have decades of experience helping Dandenong businesses stay compliant while saving time and money. We understand Dandenong's diverse industries and deliver transparent, affordable accounting.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>How much do bookkeeping services cost in Dandenong?</span>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Our fixed-fee packages are affordable and scalable. Pricing depends on your transaction volume, industry, and payroll size — but all include transparent monthly reporting and support.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>Can you fix messy or outdated books?</span>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes — that's our specialty. We regularly help Dandenong businesses clean up incomplete or outdated accounts, then transition them smoothly to Xero for clear, compliant records.
+</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>Do you handle payroll and superannuation?</span>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Absolutely. We automate your payroll and superannuation processing using Xero Payroll, ensuring compliance with both ATO and Fair Work standards.
+</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <span>What areas around Dandenong do you service?</span>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We serve all of Dandenong (3175) and surrounding suburbs including Springvale, Noble Park, Keysborough, Doveton, and Eumemmerring, plus coverage across outer Melbourne.
+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        
+             <!-- Section: Google Map -->
+            <article class="featured-article">
+                <h2>Find Us in Narre Warren</h2>
+                
+                <div class="article-content" style="text-align: center;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d301052.88534392713!2d145.09906378480764!3d-37.99683419616285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x6ad613fe1cf71e9f%3A0x5045675218cdf80!2sDandenong%2C%20Victoria%203175%2C%20Australia!3m2!1d-37.9847811!2d145.21399069999998!4m5!1s0x6ad66ab44828aceb%3A0x97953b6519da3821!2sPBS%20-%20Professional%20Bookkeeping%20Service%2C%20office%2036%20level%202%2F66%20Victor%20Cres%2C%20Narre%20Warren%20VIC%203805%2C%20Australia!3m2!1d-38.023472999999996!2d145.31374399999999!5e1!3m2!1sen!2s!4v1762284608988!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </article>
+
+            <!-- Section: Resources & Docs -->
+            <article class="featured-article" style="text-align: center;">
+                <h2>Resources & Documentation</h2>
+                
+                <div class="article-content">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">📊 Google Sheet</h4>
+                            <p style="margin-bottom: 1rem;">View our service pricing and details</p>
+                            <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQLdP3fSEPg2Qhipw50Nri7cI-ELuKT-s-JyT-x_KZjInNO0SHFHdklCFlWfIlYn8OJ8l0EwSO4SchM/pubhtml" target="_blank" class="btn btn-primary">View Sheet</a>
+                        </div>
+
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">📄 Documentation</h4>
+                            <p style="margin-bottom: 1rem;">Complete bookkeeping guides and resources</p>
+                            <a href="https://docs.google.com/document/d/e/2PACX-1vQxd_6rSsbiOaudkB11zGSzYfygd3ppd6SnOUY-29hTXnspY-JtWydrM31Qs6CmlGI4BGF1eGlevbu0/pub" target="_blank" class="btn btn-primary">Read Docs</a>
+                        </div>
+
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">🎬 Presentation</h4>
+                            <p style="margin-bottom: 1rem;">Learn about our services and approach</p>
+                            <a href="https://docs.google.com/presentation/d/e/2PACX-1vTsFwyB3sd5scfJRTTYkxg1L8-IUbzhEldZo3NGd9jpyS4uqhjJOOCF1gDFu7hulG5xwdpd24Z5DAJe/pub?start=false&loop=false&delayms=3000" target="_blank" class="btn btn-primary">View Slides</a>
+                        </div>
+
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">🗺️ Service Map</h4>
+                            <p style="margin-bottom: 1rem;">See our service areas across Melbourne</p>
+                            <a href="https://www.google.com/maps/d/u/4/edit?mid=1sRsKoayg9rOXBMNzF_og4MBOyEmyKqQ&usp=sharing" target="_blank" class="btn btn-primary">View Map</a>
+                        </div>
+
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">📋 Contact Form</h4>
+                            <p style="margin-bottom: 1rem;">Get in touch with us directly</p>
+                            <a href="https://forms.gle/C5yc7u8aoXcindDr7" target="_blank" class="btn btn-primary">Contact Form</a>
+                        </div>
+
+                        <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">🌐 Main Site</h4>
+                            <p style="margin-bottom: 1rem;">Visit our full Google Site</p>
+                            <a href="https://sites.google.com/view/bookkeepingservice-pbs/home" target="_blank" class="btn btn-primary">Visit Site</a>
+                        </div>
+
+                         <div style="text-align: center; padding: 1.5rem; background: #f5f5f5; border-radius: 8px;">
+                            <h4 style="color: #2c3e50; margin-bottom: 1rem;">bookkeeping services in Melbourne</h4>
+                            <p style="margin-bottom: 1rem;">Visit Us
+                            </p>
+                            <a href="https://pbs-bookkeeping-services.s3.us-east-005.backblazeb2.com/index.html" target="_blank" class="btn btn-primary">bookkeeping services in Melbourne
+</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PBS Bookkeeping</h3>
+                    <p><strong>www.pbservice.com.au</strong></p>
+                    <p>Level 2, 66 Victor Crescent<br>Narre Warren 3805<br>Victoria Australia</p>
+                    <p><strong>Phone: 0412 551 227</strong></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services-bookkeeping">Services</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="https://pbs-bookkeeping-services.vercel.app/about-us.html">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://pbs-bookkeeping-services.vercel.app/sitemap.html">Sitemap</a></li>
+                        <li><a href="https://pbs-bookkeeping-services.vercel.app/sitemap.xml">Sitemap</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Get in touch for a free consultation and discover how we can help your Dandenong business grow.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PBS Bookkeeping. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Handle submenu toggle on mobile
+        const navItems = document.querySelectorAll('.nav-item');
+        navItems.forEach(item => {
+            const link = item.querySelector('a');
+            link.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    item.classList.toggle('active-mobile');
+                }
+            });
+        });
+
+        // Close menu when link is clicked
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!link.parentElement.classList.contains('nav-item')) {
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Handle smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // FAQ Toggle Function
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const toggle = element.querySelector('.faq-toggle');
+            
+            element.classList.toggle('active');
+            answer.classList.toggle('show');
+                }
+    </script>
+</body>
+</html>
